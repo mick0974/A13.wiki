@@ -1,0 +1,5 @@
+# Keywords
+In this section, you'll find a list of keywords that may appear throughout the rest of the wiki:
+-  `Class UT (Class Under Test)`: A Java class that the player is required to write JUnit tests for. Every class added to the system must have at least one associated robot (opponent).
+-  `Robot (opponent)`: Refers to an AI-controlled opponent that the player competes against. The player writes tests for a specific Class UT in an attempt to outperform the selected robot. A robot is essentially represented by one or more JUnit test classes targeting the associated Class UT.
+-  `Defeating a robot`: The definition may vary depending on the game mode. Currently, a robot is considered defeated if the player achieves a JaCoCo INSTRUCTION coverage score equal to or higher than that of the robot.
